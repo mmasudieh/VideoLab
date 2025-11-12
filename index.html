@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪞</text></svg>">
+    <title>User Study Template</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div id="mobile-warning">
+        For the best experience, it's better to use a desktop computer to view this website.
+        <br>
+        <button onclick="dismissWarning()">Continue</button>
+    </div>
+    
+    <div class="content">
+        <div id="paper-info" class="paper-info">
+            <h1>User Study on Efficient Video Generation Methods</h1>
+           
+        
+        <section id="teaser" class="gallery-section">
+            <h3>For each pair of videos, please choose one of the options <b>A. Left Video B. Same C. Right Video</b> for each question. We evaluate the <b>visual quality (temporal consistency, aesthetic quality)</b> and <b>semantic quality (prompt consistency)</b> of the generated video. Finally, please provide your <b>overall quality choice</b> based on your preference.</h3>
+            <h3>感谢你参与本次测评！对于每对视频，请在每个问题中选择一个选项 A. 左侧视频 B. 相同 C. 右侧视频。我们评估生成视频的**视觉质量**（时间一致性、美学质量）和**语义质量**（提示一致性）。以及最后根据你的偏好给出**总体质量**选择。</h3>
+            <h3>1. The video captures a scene set outdoors on a dirt path surrounded by lush greenery, including bushes and trees. The focal point is a small fire burning on the ground, composed of what appears to be a white cloth and some dark, possibly charred material. The flames are dynamic, flickering and dancing, casting an orange glow that contrasts sharply with the surrounding greenery. As the video progresses, the fire continues to burn steadily, with the flames occasionally intensifying and then subsiding. The camera remains stationary throughout the sequence, maintaining a consistent view of the fire and its immediate surroundings. There are no visible animals or characters interacting with the fire; it is a solitary event captured in a natural setting. The overall atmosphere is one of quiet intensity, with the fire serving as the central element against the backdrop of nature.</h3>
+            <h3>视频捕捉了一个在户外泥泞小路上，被茂密的绿色植被包围的场景，包括灌木丛和树木。焦点是一个在地面燃烧的小火，由看起来是白色布料和一些深色、可能烧焦的材料组成。火焰动态，闪烁和舞动，投射出与周围绿色植被形成鲜明对比的橙色光芒。随着视频的推进，火焰持续稳定燃烧，偶尔火焰会增强然后减弱。在整个过程中，摄像机保持静止，保持对火焰及其周围环境的持续观察。没有可见的动物或人物与火焰互动；这是一个在自然环境中捕捉的独立事件。整体氛围是一种平静的强度，火焰作为自然背景下的中心元素。</h3>
+            <div class="gallery-32">
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>   
+                        <source src="./assets/left_videos/1.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Left Video</div>
+                </div>
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/right_videos/1__.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Right Video</div>
+                </div>
+            </div>
+            
+            <h3>2. The video captures a breathtaking view of a mountainous landscape shrouded in mist. The central focus is a prominent rock formation that rises sharply from the surrounding terrain, its rugged surface partially covered with patches of green vegetation. As the video progresses, the mist swirls around the base of the rock, creating an ethereal atmosphere. The sky above is a mix of light blue and white clouds, adding to the serene and mystical ambiance. The camera remains stationary throughout the sequence, allowing viewers to take in the tranquil beauty of the scene. The mist gradually shifts, revealing more of the lush greenery on the slopes of the mountain, while the rock formation stands as a stark, imposing silhouette against the soft, diffused light of the overcast sky.</h3>
+            <h3>视频捕捉了一幅令人叹为观止的雾蒙蒙的山地景观。画面中心是一个从周围地形陡然升起的地貌显著岩石构造，其崎岖的表面部分被绿色植被覆盖。随着视频的推进，雾气在岩石底部盘旋，营造出一种空灵的氛围。上方的天空是浅蓝和白云的混合，增添了宁静神秘的氛围。在整个序列中，摄像机保持静止，让观众能够领略这一场景的宁静美景。雾气逐渐散去，揭示了山坡上茂密的绿色植被，而岩石构造则作为一个鲜明、威严的轮廓，在多云天空柔和的散射光中显得格外突出。</h3>
+
+
+            <div class="gallery-32">
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/left_videos/2.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Left Video</div>
+                </div>
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/right_videos/2.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Right Video</div>
+                </div>
+            </div>
+            
+            <h3>3. The video captures a vibrant nighttime scene featuring a grand, illuminated building resembling a castle or church, set against a dark sky. In front of the building, a field of yellow lights is arranged in neat rows, creating a striking contrast with the dark surroundings. As the video progresses, colorful fireworks burst into the night sky, adding dynamic visual elements to the scene. The fireworks display includes various colors such as purple, blue, pink, and orange, which light up the sky in succession. The camera remains stationary throughout the sequence, focusing on the building and the field of lights, while the fireworks provide a lively backdrop. The overall atmosphere is festive and celebratory, enhanced by the bright lights and the spectacular firework.</h3>
+            <h3>这段视频捕捉到了一个充满活力的夜景，以一座宏伟的、明亮的建筑为特色，类似于城堡或教堂，在黑暗的天空中。在建筑物前面，一片黄色的灯光整齐地排列成一排，与黑暗的环境形成了鲜明的对比。随着视频的进行，五颜六色的烟花在夜空中迸发，为场景增添了动态的视觉元素。烟花表演包括紫色、蓝色、粉色和橙色等各种颜色，它们相继照亮了天空。相机在整个序列中保持静止，聚焦在建筑物和灯光领域，而烟花提供了生动的背景。整体气氛是喜庆和庆祝的，明亮的灯光和壮观的烟花增强了气氛。</h3>
+
+
+            <div class="gallery-32">
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/left_videos/3.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Left Video</div>
+                </div>
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/right_videos/3.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Right Video</div>
+                </div>
+            </div>
+
+            <h3>4. The video captures a dramatic scene of a wildfire engulfing a landscape. In the foreground, a lone, leafless tree stands resiliently amidst the chaos. The tree's gnarled branches stretch out, creating an intricate network against the backdrop of the burning ground. The fire rages in the distance, its bright orange and yellow flames consuming the dry vegetation. Thick, dark smoke billows upwards, obscuring parts of the sky and adding to the sense of urgency and danger. The ground is scorched, with charred remnants of plants and trees scattered around. The smoke swirls and drifts, creating a hazy atmosphere that partially obscures the view of the burning area. The overall scene conveys a powerful sense of destruction and the relentless force of nature.</h3>
+            <h3>这段视频捕捉到了一场野火吞噬景观的戏剧性场景。在前景中，一棵孤独的无叶树在混乱中矗立着。这棵树的粗糙的树枝伸出来，在燃烧的地面的背景下形成了一个复杂的网络。火在远处肆虐，它明亮的橙色和黄色的火焰吞噬着干燥的植被。浓密的黑烟向上冒，遮遮了部分天空，增加了紧迫感和危险感。地面被烧焦了，周围散落着烧焦的植物和树木。烟雾旋转和漂移，营造出朦胧的气氛，部分遮挡了燃烧区域的视野。整个场景传达了强烈的破坏感和大自然的无情力量。</h3>
+            </h3>
+
+
+            <div class="gallery-32">
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/left_videos/4.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Left Video</div>
+                </div>
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/right_videos/4.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Right Video</div>
+                </div>
+            </div>
+
+            <h3>5. The video captures a serene natural scene featuring a picturesque waterfall cascading down a rocky cliff into a flowing river below. The waterfall is composed of multiple streams of water, creating a dynamic and soothing visual effect. Surrounding the waterfall, lush greenery, including trees and bushes, frames the scene, adding to the tranquil atmosphere. The river below is clear, with visible rocks and patches of aquatic plants, indicating a healthy ecosystem. The sunlight filters through the foliage, casting dappled shadows on the water's surface, enhancing the natural beauty of the setting. There are no animals or human characters present in the video, allowing the viewer to fully immerse themselves in the peaceful and untouched environment. The camera remains stationary throughout the sequence, focusing on capturing the stillness and tranquility of the waterfall and its surroundings.</h3>
+            <h3>该视频捕捉到了一个宁静的自然场景，风景如画的瀑布从岩石悬崖上流向下面的一条流动的河流。瀑布由多条水流组成，营造出动态和舒缓的视觉效果。瀑布周围，郁郁葱葱的绿色植物，包括树木和灌木丛，构成了场景，增添了宁静的气氛。下面的河流清澈，有可见的岩石和水生植物斑块，表明生态系统健康。阳光穿过树叶，在水面投下斑驳的阴影，增强了环境的自然美。视频中没有动物或人类角色，让观众完全沉浸在宁静和未被触及的环境中。相机在整个序列中保持静止，专注于捕捉瀑布及其周围的寂静和宁静。</h3>
+
+
+            <div class="gallery-32">
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/left_videos/5.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Left Video</div>
+                </div>
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/right_videos/5.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Right Video</div>
+                </div>
+            </div>
+
+            <h3>6. The video captures a mesmerizing display of the Northern Lights (Aurora Borealis) over a serene landscape. The sky is filled with countless stars, creating a breathtaking backdrop for the vibrant green auroras that sweep across it. The auroras move gracefully from left to right, their luminous green hues contrasting beautifully against the dark blue of the night sky. Below, a range of mountains stretches across the horizon, their silhouettes barely visible against the starry expanse. In the foreground, a body of water reflects the celestial lights, adding a tranquil element to the scene. The overall atmosphere is one of peace and wonder, as the natural phenomenon of the Northern Lights illuminates the night sky.
+            </h3>
+            <h3>该视频捕捉到了北极光（Aurora Borealis）在宁静的景观上令人着迷的展示。天空中充满了无数的星星，为席卷它的充满活力的绿色极光创造了令人叹为观止的背景。极光从左到右优雅地移动，它们明亮的绿色色调与夜空的深蓝色形成了美丽的对比。下面，一系列山脉横跨地平线，在星空下几乎看不到它们的轮廓。在前景中，一个水体反射着天体的光芒，为场景增添了宁静的元素。整体氛围是和平与奇迹的，因为北极光的自然现象照亮了夜空。
+            </h3>
+
+
+            <div class="gallery-32">
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/left_videos/6_.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Left Video</div>
+                </div>
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/right_videos/6.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Right Video</div>
+                </div>
+            </div>
+
+            <h3>7. The video captures a serene nighttime scene in a small town or village, illuminated by warm, festive lights adorning the buildings. The street is lined with houses and shops, each decorated with strings of lights that create a cozy, inviting atmosphere. Snow blankets the ground, adding to the wintry charm. Cars are parked along the sides of the street, and a few vehicles can be seen driving past, their headlights briefly illuminating the scene before they disappear into the darkness. The camera remains stationary throughout the sequence, allowing viewers to take in the tranquil beauty of the illuminated streetscape. The overall ambiance is peaceful and festive, evoking a sense of warmth and community during the holiday season.
+            </h3>
+            <h3>这段视频捕捉到了一个小镇或村庄宁静的夜景，被装饰着建筑物的温暖、喜庆的灯光照亮。街道两旁都是房屋和商店，每家都装饰着一串串的灯光，营造出舒适、温馨的氛围。雪覆盖了地面，增加了冬天的魅力。汽车停在路边，可以看到几辆车驶过，他们的车灯短暂地照亮了场景，然后消失在黑暗中。相机在整个序列中保持静止，让观众欣赏到被照亮的街景的宁静之美。整体氛围是和平和喜庆的，在假日季节唤起了一种温暖和社区感。
+            </h3>
+
+
+            <div class="gallery-32">
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/left_videos/7.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Left Video</div>
+                </div>
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/right_videos/7.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Right Video</div>
+                </div>
+            </div>
+
+            <h3>8. The video captures a serene scene of a body of water, likely an ocean or sea, under the influence of sunlight. The surface of the water is gently rippling, creating a dynamic texture that reflects the light. The sunlight creates a shimmering effect on the water's surface, forming bright, scattered spots that move slightly as the water ripples. The overall color palette is dominated by shades of blue, ranging from deep to lighter hues, which enhances the tranquil atmosphere. There are no visible objects, animals, or characters in the frame, focusing entirely on the natural beauty of the water and its interaction with light. The camera remains steady throughout the sequence, maintaining a consistent angle that allows viewers to fully appreciate the subtle movements and reflections on the water's surface. The video emphasizes the peacefulness and the calming effect of nature, inviting viewers to immerse themselves in the quiet beauty of the scene.
+            </h3>
+            <h3>这段视频捕捉到了在阳光影响下水体的宁静场景，可能是海洋或海洋。水的表面轻轻地波纹，形成一种反射光线的动态纹理。阳光在水面上产生闪亮的效果，形成明亮的、分散的斑点，随着水的涟漪而略微移动。整体调色板以蓝色色调为主，从深色调到浅色不等，这增强了宁静的氛围。框架中没有可见的物体、动物或人物，完全专注于水的自然之美及其与光的相互作用。相机在整个序列中保持稳定，保持一致的角度，让观众充分欣赏水面的微妙运动和反射。该视频强调了大自然的宁静和平静效果，邀请观众沉浸在场景的宁静之美中。
+            </h3>
+
+
+            <div class="gallery-32">
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/left_videos/8.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Left Video</div>
+                </div>
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/right_videos/8.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Right Video</div>
+                </div>
+            </div>
+
+            <h3>9. The video captures a serene sunset scene by a calm body of water. The sky is painted with hues of orange and pink, transitioning into a darker blue as it meets the horizon. The sun is positioned low on the horizon, casting a warm glow over the water's surface, which reflects the colors of the sky. Gentle waves lap against a pebble-strewn shore, creating a soothing sound that complements the tranquil atmosphere.\n\nIn the foreground, a clear glass sphere rests on the pebbles, reflecting the vibrant colors of the sunset and the shimmering water. The sphere's reflective surface creates an illusion, making it appear as though the sunset is encapsulated within its transparent form. The water ripples softly around the pebbles, adding to the peaceful ambiance of the scene. The overall composition of the video evokes a sense of calm and tranquility, inviting viewers to appreciate the beauty of nature at dusk.
+            </h3>
+            <h3>这段视频捕捉到了平静的水体旁宁静的日落场景。天空被涂成橙色和粉色的色调，当它与地平线相遇时，会转变为深蓝色。太阳位于地平线的低位，在水面上投射出温暖的光芒，反射着天空的颜色。温柔的海浪拍打着鹅卵石的海岸，发出舒缓的声音，与宁静的氛围相得益彰。\n\n在前景，一个透明的玻璃球体放在鹅卵石上，反映了日落和波光粼粼的水的鲜艳色彩。球体的反射表面创造了一种错觉，使它看起来像是日落被封装在其透明形式中。水在鹅卵石周围轻轻地涟漪，增添了场景的宁静氛围。视频的整体构图唤起了一种平静和安宁的感觉，邀请观众在黄昏时分欣赏大自然的美。
+            </h3>
+
+
+            <div class="gallery-32">
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/left_videos/9.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Left Video</div>
+                </div>
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/right_videos/9.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Right Video</div>
+                </div>
+            </div>
+
+            <h3>10. A character with a green robe and a red cape is standing in a scene with a dramatic and somewhat chaotic background. The character is performing a series of hand gestures, which appear to be magical or mystical in nature. The background is filled with ruins and debris, suggesting a scene of destruction or a battlefield. The character's movements are deliberate and seem to be part of a ritual or spellcasting. The lighting is dim, with a warm glow emanating from the character's hands, enhancing the mystical atmosphere. The main subject is a character dressed in a green robe with a red cape, wearing a golden belt with intricate designs. The character is performing hand gestures, which are the focal point of the video. The character's hands are the center of attention, with the fingers forming various shapes and symbols. The character's body is mostly stationary, with the focus on the hand movements. The background is a scene of ruins and debris, with large, twisted metal structures and broken stone elements. The setting appears to be outdoors, with a mix of natural and man-made elements. The lighting is dim, with a warm glow emanating from the character's hands, creating a dramatic and somewhat mysterious atmosphere. The camera is stationary, focusing on a medium close-up view of the character's upper body and hands. The camera does not move, maintaining a steady and clear view of the character's actions.
+            
+            </h3>
+            <h3>一个身穿绿色长袍和红色斗篷的角色站在一个戏剧性和有点混乱背景的场景中。这个角色正在表演一系列手势，这些手势在本质上似乎是神奇的或神秘的。背景充满了废墟和碎片，暗示着一个毁灭的场景或战场。角色的动作是故意的，似乎是仪式或施法的一部分。灯光昏暗，角色的手散发出温暖的光芒，增强了神秘的气氛。主要主题是一个身穿绿色长袍和红色斗篷的角色，戴着一条设计复杂的金色腰带。角色正在执行手势，这是视频的焦点。角色的手是关注的焦点，手指形成各种形状和符号。角色的身体大多是静止的，重点是手部动作。背景是一个废墟和碎片的场景，有大型、扭曲的金属结构和破碎的石头元素。环境似乎是户外，混合了自然和人造元素。灯光昏暗，从角色的手中散发出温暖的光芒，营造出一种戏剧性和有点神秘的气氛。相机是静止的，聚焦在角色上半身和手部的中等特写视图上。相机不会移动，保持对角色动作的稳定和清晰的视图。
+            </h3>
+
+
+            <div class="gallery-32">
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/left_videos/10.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Left Video</div>
+                </div>
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/right_videos/10.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Right Video</div>
+                </div>
+            </div>
+
+            <h3>11. A man is seen in a recording studio, intently focused on his work. He is positioned in front of a soundboard with microphones, and he appears to be adjusting or preparing to record. The man has short, neatly styled hair and is wearing a dark sweater. The studio is warmly lit, with a wooden desk and sound equipment visible in the background. The man's movements are subtle and deliberate, primarily involving his hands as he adjusts or interacts with the soundboard and microphones. His head occasionally moves slightly as he looks around or focuses on his task. The background remains static, with no significant changes or movements. The main subject is a man with short, dark hair, wearing a dark sweater. He is positioned in front of a soundboard with microphones, which are prominently featured in the foreground. The man's hands are seen adjusting or interacting with the soundboard and microphones, indicating he is preparing for or conducting a recording session. The camera is stationary, providing a medium close-up view of the man and the soundboard, capturing his actions and expressions clearly.
+
+            </h3>
+            <h3>看到一个男人在录音室里，专心致志地工作。他被定位在带麦克风的音板前，他似乎正在调整或准备录音。这个男人留着一头整齐的短发，穿着一件深色毛衣。工作室光线温馨，背景中可以看到一张木桌和音响设备。这个人的动作是微妙而深思熟虑的，主要涉及他的手，因为他调整或与音板和麦克风互动。当他环顾四周或专注于任务时，他的头偶尔会微微移动。背景保持静止，没有明显的变化或运动。主要主题是一个留着黑色短发、穿着深色毛衣的男人。他被安置在带麦克风的音板前，麦克风在前景中很突出。可以看到该男子的手在调整或与音板和麦克风互动，这表明他正在准备或进行录音。相机是静止的，提供了男人和音板的中等特写视图，清晰地捕捉到了他的动作和表情。
+            </h3>
+
+
+            <div class="gallery-32">
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/left_videos/11.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Left Video</div>
+                </div>
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/right_videos/11.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Right Video</div>
+                </div>
+            </div>
+
+            <h3>12. A construction worker is operating a crane to lift a large, red-colored object, possibly a piece of construction material or equipment, from a flatbed truck to a building under construction. The scene takes place in a snowy environment with a partially constructed wooden structure in the background. The worker is dressed in a dark jacket and jeans, and the crane is a large, industrial model with a long boom and a cab at the end. The truck is a black flatbed with visible tires and a red object hanging from the boom. The background features a partially constructed wooden building with exposed wooden beams and walls. The scene is set in a snowy area with patches of snow and mud visible on the ground. There are trees and a clear sky, indicating it is daytime. The main subjects are the construction worker and the crane. The worker is positioned in the cab of the crane, operating the controls to lift the red object. The crane is a large, industrial model with a long boom and a cab at the end. The red object is hanging from the boom, being lifted from the flatbed truck. The worker is wearing a dark jacket and jeans, and the crane is white with visible tires and a cab. The camera is stationary, providing a wide view of the scene, capturing the entire action of the crane lifting the red object from the truck to the building.
+            </h3>
+            <h3>一名建筑工人正在操作起重机，将一个大的红色物体，可能是一块建筑材料或设备，从平板卡车上抬到正在建设中的建筑物上。这个场景发生在一个白雪皑皑的环境中，背景是部分建造的木制结构。工人穿着深色夹克和牛仔裤，起重机是一个大型的工业模型，末端有一个长吊杆和驾驶室。这辆卡车是一辆黑色平板车，轮胎清晰可见，吊杆上挂着一个红色物体。背景是一栋部分建造的木制建筑，有裸露的木梁和墙壁。场景设置在一个白雪皑皑的地区，地面上可以看到一片雪和泥泞。有树木和晴朗的天空，表明是白天。主要科目是建筑工人和起重机。工人被安置在起重机的驾驶室中，操作控制装置来抬起红色物体。起重机是一个大型的工业模型，有一个长吊杆，末端有一个驾驶室。紅色物體掛在吊杆上，正從平板卡車上抬起。工人穿着一件深色夹克和牛仔裤，起重机是白色的，有可见的轮胎和一辆出租车。相机是静止的，提供了场景的宽视角，捕捉到了起重机将红色物体从卡车抬到建筑物的整个动作。
+            </h3>
+
+
+            <div class="gallery-32">
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/left_videos/12.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Left Video</div>
+                </div>
+                <div class="gallery-item" style=" --aspect-ratio: 16 / 9;  grid-column: span 16; grid-row: span 9;">
+                    <video class="gallery-video" loop muted autoplay>
+                        <source src="./assets/right_videos/12.mp4" type="video/mp4">
+                    </video>
+                    <div class="resolution">Right Video</div>
+                </div>
+            </div>
+        
+        </section>
+
+        
+
+    </div>
+
+   <!-- Modal for image enlargement -->
+<!-- Modal for image enlargement -->
+    <!-- Modal for image enlargement -->
+<div id="modal" class="modal">
+    <span class="close">&times;</span>
+    <div class="modal-content-container">
+        <div class="modal-content" id="modal-img"></div>
+    </div>
+    <div id="caption"></div>
+    <a class="prev">&#10094;</a>
+    <a class="next">&#10095;</a>
+      
+    <div id="resolution" class="resolution"></div>
+    <div class="thumbnails">
+        <!-- Thumbnails will be generated dynamically by JavaScript -->
+    </div>
+</div>
+
+    
+    
+
+    <script src="./script.js"></script>
+</body>
+</html>
